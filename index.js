@@ -117,7 +117,7 @@ const client = new MongoClient(uri, {
 
 async function run() {
   try {
-    await client.connect();
+    // await client.connect();
 
     const plantsCollection = client.db('Plant-Tracker').collection('All-Plants');
 
@@ -171,7 +171,7 @@ async function run() {
     });
 
     // Ping MongoDB
-    await client.db("admin").command({ ping: 1 });
+    // await client.db("admin").command({ ping: 1 });
     console.log("✅ Successfully connected to MongoDB");
 
   } catch (err) {
